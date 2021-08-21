@@ -11,9 +11,9 @@ On this page:
 
 [Defining A Global Parts Blacklist](#defining-a-global-parts-blacklist)
 
-[Sample Part Config: Printing Hidden Parts](#sample-part-config:-printing-hidden-parts)
+[Sample Part Config Printing Hidden Parts](#sample-part-config-printing-hidden-parts)
 
-[Sample Part Config: Print Parts That Need Special Resources](#sample-part-config:-print-parts-that-need-special-resources)
+[Sample Part Config Print Parts That Need Special Resources](#sample-part-config-print-parts-that-need-special-resources)
 
 
 # Adding The 3D Printer And Recycler To Your Part
@@ -173,7 +173,7 @@ PARTS_BLACKLIST
 	blacklistedPart = wbiGNBlackBox
 }
 ```
-# Sample Part Config: Printing Hidden Parts
+# Sample Part Config Printing Hidden Parts
 This example shows how to hide a part from the VAB/SPH parts catalog but still allow it to be printed from a 3D printer. It also demonstrates how to add other parts as requirements.
 ```
 // We're going to modify the GND-00 Gravitic Engine so that it can only be made in space. It requires specialized components, some of which can't be 3D printed,
@@ -205,7 +205,7 @@ This example shows how to hide a part from the VAB/SPH parts catalog but still a
 	}
 }
 ```
-# Sample Part Config: Print Parts That Need Special Resources
+# Sample Part Config Print Parts That Need Special Resources
 In this example, we have a part that's hidden from the VAB/SPH, and it needs special conditions and resources to be printed.
 ```
 // The GN Furnace can't be bought in the VAB/SPH, but it can be printed.
