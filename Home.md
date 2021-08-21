@@ -68,3 +68,39 @@ To add the 3D Printer to your part, here is a sample config node:
 //		}
 	}
 ```
+To add the recycler:
+```
+	MODULE
+	{
+		name = WBICargoRecycler
+		
+		// The number of units of a resource to recycle per second.
+		recycleSpeedUSec = 0.5
+
+		// What percentage of the resources that can be recycled.
+		recyclePercentage = 0.45
+
+		// Flag to indicate whether or not to allow specialists to improve the recycle speed. 
+		// Exactly how the specialist does that is a trade secret.
+		UseSpecialistBonus = true
+
+		// Per experience rating, how much to improve the recycle speed by.
+		// The recycler part must have crew capacity.
+		SpecialistBonus = 0.05
+
+		// The skill required to improve the recycling speed.
+		ExperienceEffect = "ConverterSkill"
+
+		// Name of the effect to play from the part's EFFECTS node when the recycler is running.
+//		runningEffect = 
+
+		// The recycler itself may require one or more resources in order to operate.
+		// You can also use INPUT_RESOURCE in place of RESOURCE, but the other fields remain the same.		
+		// It's possible to have some kind of OUTPUT_RESOURCE as well, but we just use the stock resources.
+		RESOURCE
+		{
+			name = ElectricCharge
+			rate = 5
+		}
+	}
+```
