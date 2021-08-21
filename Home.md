@@ -3,7 +3,7 @@ Sandcastle is a mod for Kerbal Space Program that adds the ability to 3D print s
 
 On this page:
 
-Adding the 3D Printer and/or recycler to your part
+[Adding The 3D Printer And Recycler To Your Part](adding-the-3d-printer-and-recycler-to-your-part)
 
 Defining a Materials List For A Part Category
 
@@ -16,7 +16,7 @@ Sample Part Config: Printing Hidden Parts
 Sample Part Config: Print Parts That Need Special Resources
 
 
-# Adding the 3D Printer and/or recycler to your part.
+# Adding The 3D Printer And Recycler To Your Part
 To add the 3D Printer to your part, here is a sample config node:
 ```
 	MODULE
