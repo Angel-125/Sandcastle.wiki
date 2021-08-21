@@ -6,7 +6,7 @@ Adding the 3D Printer and/or recycler to your part.
 
 # Adding the 3D Printer and/or recycler to your part.
 To add the 3D Printer to your part, here is a sample config node:
-`
+```
 	MODULE
 	{
 		name = WBIPrintShop
@@ -67,4 +67,4 @@ To add the 3D Printer to your part, here is a sample config node:
 //			blacklistedPart = boomerangFish
 //		}
 	}
-`
+```
