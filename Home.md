@@ -5,15 +5,15 @@ On this page:
 
 [Adding The 3D Printer And Recycler To Your Part](#adding-the-3d-printer-and-recycler-to-your-part)
 
-Defining a Materials List For A Part Category
+[Defining A Materials List For A Part Category](#defining-a-materials-list-for-a-part-category)
 
-Defining Resource Requirements For A Tech Node
+[Defining Resource Requirements For A Tech Node](#defining-resource-requirements-for-a-tech-node)
 
-Defining A Global Parts Blacklist
+[Defining A Global Parts Blacklist](#defining-a-global-parts-blacklist)
 
-Sample Part Config: Printing Hidden Parts
+[Sample Part Config: Printing Hidden Parts](#sample-part-config:-printing-hidden-parts)
 
-Sample Part Config: Print Parts That Need Special Resources
+[Sample Part Config: Print Parts That Need Special Resources](#sample-part-config:-print-parts-that-need-special-resources)
 
 
 # Adding The 3D Printer And Recycler To Your Part
