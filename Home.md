@@ -13,6 +13,8 @@ Defining A Global Parts Blacklist
 
 Sample Part Config: Printing Hidden Parts
 
+Sample Part Config: Print Parts That Need Special Resources
+
 
 # Adding the 3D Printer and/or recycler to your part.
 To add the 3D Printer to your part, here is a sample config node:
@@ -203,7 +205,7 @@ This example shows how to hide a part from the VAB/SPH parts catalog but still a
 	}
 }
 ```
-# Sample Part Config: Printing Hidden Parts
+# Sample Part Config: Print Parts That Need Special Resources
 In this example, we have a part that's hidden from the VAB/SPH, and it needs special conditions and resources to be printed.
 ```
 // The GN Furnace can't be bought in the VAB/SPH, but it can be printed.
