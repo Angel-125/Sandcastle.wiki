@@ -2,6 +2,7 @@ Welcome to the Sandcastle wiki!
 Sandcastle is a mod for Kerbal Space Program that adds the ability to 3D print stock inventory cargo parts using local resources. Out of the box it prints parts from Ore, but it offers powerful configuration options such as requirements for unique resources, environmental conditions, and even other parts that serve as components.
 
 On this page:
+
 Adding the 3D Printer and/or recycler to your part.
 
 # Adding the 3D Printer and/or recycler to your part.
