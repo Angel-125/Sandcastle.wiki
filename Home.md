@@ -214,13 +214,6 @@ PART:NEEDS[Sandcastle]
 {
 	name = wbiGNFurnace
 
-	// Hide the part from the VAB/SPH so that it can only be printed from a 3D printer.
-	category = none
-	TechHidden = true
-
-	// Make sure that the part can be printed from a 3D printer.
-	canPrintHiddenPart = true
-
 	// The GN Furnace can only be made in a high gravity environment and in a vacuum- like, say, on Tylo...
 	minimumGravity = 9.81
 	minimumPressure = 0
