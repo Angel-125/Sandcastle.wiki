@@ -1,1 +1,70 @@
 Welcome to the Sandcastle wiki!
+Sandcastle is a mod for Kerbal Space Program that adds the ability to 3D print stock inventory cargo parts using local resources. Out of the box it prints parts from Ore, but it offers powerful configuration options such as requirements for unique resources, environmental conditions, and even other parts that serve as components.
+
+On this page:
+Adding the 3D Printer and/or recycler to your part.
+
+# Adding the 3D Printer and/or recycler to your part.
+To add the 3D Printer to your part, here is a sample config node:
+`
+	MODULE
+	{
+		name = WBIPrintShop
+
+		// The maximum volume that the printer can print, in liters. Set to less than 0 for no restrictions.
+		maxPrintVolume = 200
+
+		// The number of resource units per second that the printer can print.
+		printSpeedUSec = 1
+
+		// Flag to indicate whether or not to allow specialists to improve the print speed. 
+		// Exactly how the specialist does that is a trade secret.
+		UseSpecialistBonus = true
+
+		// Per experience rating, how much to improve the print speed by.
+		// The print shop part must have crew capacity.
+		SpecialistBonus = 0.05
+
+		// The skill required to improve the print speed.
+		ExperienceEffect = "ConverterSkill"
+
+		// Name of the effect to play from the part's EFFECTS node when the printer is running.
+//		runningEffect = 
+
+		// The printer itself may require one or more resources in order to operate.
+		// You can also use INPUT_RESOURCE in place of RESOURCE, but the other fields remain the same.		
+		// It's possible to have some kind of OUTPUT_RESOURCE as well, but we just use the stock resources.
+		RESOURCE
+		{
+			name = ElectricCharge
+			rate = 5
+		}
+
+		// Normally, 3D printers can print from any category, but you can create specialized printers
+		// that can only print from one or more categories. To do so, simply specify a CATEGORY_WHITELIST
+		// and one or more whitelistedCategory entries.
+//		CATEGORY_WHITELIST
+//		{
+//			whitelistedCategory = Pods
+//			whitelistedCategory = Electrical
+//			whitelistedCategory = none
+//		}
+
+		// Normally, 3D printers can print any part that fits in its maxPrintVolume, but you can create specialized printers
+		// that can only print one or more parts. To do so, simply specify a PARTS_WHITELIST and one or more whitelistedPart entries.
+		// Parts on the whitelist can be printed even if they show up on the global PARTS_BLACKLIST.
+//		PARTS_WHITELIST
+//		{
+//			whitelistedPart = batteryPack
+//			whitelistedPart = probeCoreCube
+//		}
+
+		// Normally, 3D printers can print any part that fits in its maxPrintVolume, but you can create specialized printers
+		// that are incapable of printing parts on this list. To do so, simply specify a PARTS_BLACKLIST and one or more blacklistedPart entries.
+//		PARTS_BLACKLIST
+//		{
+//			blacklistedPart = whoopieCushions
+//			blacklistedPart = boomerangFish
+//		}
+	}
+`
